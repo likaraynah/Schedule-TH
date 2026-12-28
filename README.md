@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://likaraynah.github.io/Schedule-TH/"><img src="https://img.shields.io/badge/Live%20Demo-Schedule-TH-111111?style=flat-square" alt="Live Demo"></a>
+  <a href="https://likaraynah.github.io/Schedule-TH/"><img src="https://img.shields.io/badge/Live%20Demo-Schedule--TH-111111?style=flat-square" alt="Live Demo"></a>
   <img src="https://img.shields.io/badge/React-19-111111?style=flat-square" alt="React-19">
   <img src="https://img.shields.io/badge/_-TypeScript-111111?style=flat-square" alt="TypeScript">
   <img src="https://img.shields.io/badge/_-Vite-111111?style=flat-square" alt="Vite">
