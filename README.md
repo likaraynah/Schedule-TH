@@ -1,45 +1,50 @@
-<div align="center">
+<p align="center">
+  <a href="https://likaraynah.github.io/Schedule-TH/"><img src="public/favicon.svg" width="96" alt="Schedule-TH logo"></a>
+</p>
 
-# Schedule-TH · ตารางเวลาทำงาน
+<h1 align="center">Schedule-TH</h1>
 
-**เว็บแอปจัดตารางผลัด เช็กเวลาเข้า-ออกงานรายวัน และดูภาพรวมทีมแบบรายวัน รายสัปดาห์ และรายเดือน**
-*A Thai work schedule and shift tracker with daily check-in/check-out, team overviews, and CSV import/export.*
+<p align="center">
+  <em>ใครเข้ากะไหน เข้ากี่โมง ออกกี่โมง ดูได้ทั้งทีม</em>
+</p>
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://likaraynah.github.io/Schedule-TH/)
-![React 19](https://img.shields.io/badge/React%2019-0F172A?style=for-the-badge&logo=react&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-0F172A?style=for-the-badge&logo=typescript&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-0F172A?style=for-the-badge&logo=vite&logoColor=white)
+<p align="center">
+  <a href="https://likaraynah.github.io/Schedule-TH/"><img src="https://img.shields.io/badge/Live%20Demo-Schedule-TH-111111?style=flat-square" alt="Live Demo"></a>
+  <img src="https://img.shields.io/badge/React-19-React%2019-111111?style=flat-square" alt="React-19">
+  <img src="https://img.shields.io/badge/TypeScript-TypeScript-111111?style=flat-square" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Vite-Vite-111111?style=flat-square" alt="Vite">
+</p>
 
-</div>
+<p align="center">
+  <a href="https://likaraynah.github.io/Schedule-TH/"><img src="assets/screenshot.png" width="880" alt="หน้า Schedule-TH มุมมองรายวัน: สรุปพนักงานที่แสดง เช็กอินแล้ว มาสาย ชั่วโมงรวม และบัตรพนักงานพร้อมปุ่มเช็กอิน เช็กเอาต์ และแก้ไข"></a>
+</p>
 
-## 🔗 Live Demo
+<p align="center">
+  <strong>รายวัน · รายสัปดาห์ · รายเดือน · ภาพรวมทุกคน · นำเข้าและส่งออก <code>.csv</code></strong>
+</p>
 
-**[https://likaraynah.github.io/Schedule-TH/](https://likaraynah.github.io/Schedule-TH/)**
+---
 
-## ✨ ฟีเจอร์หลัก (Features)
+## คืออะไร
 
-- **มุมมองรายวัน**: เช็กอิน / เช็กเอาต์ และแก้ไขเวลาแบบ HH:MM รวมกะข้ามคืน
-- สถานะการเข้างาน: ปกติ, มาสาย, ขาดงาน, ลางาน, วันหยุด พร้อมบันทึกหมายเหตุ
-- **มุมมองรายสัปดาห์**: ตารางพนักงานทั้งสัปดาห์ จันทร์ถึงอาทิตย์
-- **มุมมองรายเดือน**: ภาพรวมทั้งเดือน และสรุปชั่วโมงของแต่ละคน
-- **ภาพรวมทุกคน**: ดูว่าใครเข้าผลัดไหนในวัน สัปดาห์ หรือเดือนที่เลือก
-- **จัดการระบบ**: เพิ่ม แก้ไข ลบ และค้นหาพนักงาน (รหัส ชื่อ-สกุล ตำแหน่ง เบอร์โทร) และผลัด (รหัส ชื่อ เวลาเริ่ม-สิ้นสุด สี วันหยุด)
-- คำนวณชั่วโมงทำงานตามตารางและชั่วโมงทำงานจริง
-- นำเข้า / ส่งออกไฟล์ `.csv` แบบ UTF-8 พร้อม BOM เพื่อให้ภาษาไทยเปิดใน Excel และ Google Sheets ได้ถูกต้อง ส่งออกได้ทั้งตารางงานทั้งหมด ตารางงานเดือนนี้ และรายชื่อพนักงาน
-- เก็บข้อมูลใน `localStorage` ของเบราว์เซอร์ และใส่ข้อมูลตัวอย่างกลับมาได้จากหน้าจัดการ
+Schedule-TH คือเว็บแอปจัดตารางผลัดและเช็กเวลาเข้า-ออกงานของทีม ดูได้ทั้งรายวัน รายสัปดาห์ รายเดือน และภาพรวมทุกคน
 
-## 🛠 เทคโนโลยีที่ใช้ (Tech Stack)
+A Thai work schedule and shift tracker with daily check-in/check-out and CSV import/export.
 
-| ส่วน | รายละเอียด |
-| --- | --- |
-| UI | React 19, React DOM |
-| ภาษา | TypeScript |
-| Build tool | Vite, `@vitejs/plugin-react` |
-| ทดสอบ | `tsx --test` (Node.js test runner) |
-| Lint | oxlint |
-| ที่เก็บข้อมูล | `localStorage` |
+## ฟีเจอร์
 
-## 💻 การใช้งานในเครื่อง (Local Development)
+- **รายวัน** เช็กอิน เช็กเอาต์ และแก้ไขเวลาแบบ HH:MM รองรับกะข้ามคืน ค้นหาและกรองตามผลัดได้
+- สถานะการเข้างาน: ปกติ, มาสาย, ขาดงาน, ลางาน, วันหยุด พร้อมหมายเหตุ
+- **รายสัปดาห์** ตารางพนักงานทั้งสัปดาห์ จันทร์ถึงอาทิตย์
+- **รายเดือน** ภาพรวมทั้งเดือน และสรุปชั่วโมงของแต่ละคน
+- **ภาพรวม** ดูว่าใครอยู่ผลัดไหนในวัน สัปดาห์ หรือเดือนที่เลือก
+- **จัดการ** เพิ่ม แก้ไข ลบ และค้นหาพนักงาน (รหัส ชื่อ-สกุล ตำแหน่ง เบอร์โทร) และผลัด (รหัส ชื่อ เวลาเริ่ม-สิ้นสุด สี วันหยุด)
+- คำนวณชั่วโมงตามตารางและชั่วโมงทำงานจริง
+- นำเข้า `.csv` พร้อมตัวอย่างก่อนยืนยัน เลือกตรวจจับชนิดไฟล์อัตโนมัติ และเลือกรวมหรือแทนที่ข้อมูลเดิม
+- ส่งออก `.csv` แบบ UTF-8 พร้อม BOM ให้ภาษาไทยเปิดใน Excel ได้ถูกต้อง: ตารางงานทั้งหมด ตารางงานเดือนนี้ และรายชื่อพนักงาน
+- ข้อมูลตัวอย่างใส่กลับมาได้จากหน้าจัดการ
+
+## เริ่มใช้งาน
 
 ต้องมี Node.js และ npm
 
@@ -60,9 +65,33 @@ npm run dev
 | `npm test` | รันเทสต์ใน `src/lib/*.test.ts` |
 | `npm run lint` | ตรวจโค้ดด้วย oxlint |
 
+## ทำงานอย่างไร
+
+React 19 + TypeScript + Vite
+
+การอ่านและเขียน CSV อยู่ใน `src/lib/csv.ts` และการคำนวณเวลาอยู่ใน `src/lib/time.ts` ทั้งสองส่วนมีเทสต์ด้วย Node.js test runner ผ่าน `tsx`
+
+ข้อมูลเก็บใน `localStorage` ที่คีย์ `tarang-wela-tham-ngan:v1` ถ้าล้างข้อมูล ระบบจะไม่ใส่ข้อมูลตัวอย่างกลับมาเอง
+
+ทุกครั้งที่ push ขึ้น `main` GitHub Actions จะ build และ deploy ไปที่ GitHub Pages
+
+## FAQ
+
+**เช็กเอาต์ก่อนเช็กอินได้ไหม**
+ไม่ได้ แอปจะบอกให้เช็กอินก่อน
+
+**กะดึกที่เลิกหลังเที่ยงคืน คิดชั่วโมงถูกไหม**
+ถูก ถ้าเวลาออกน้อยกว่าเวลาเข้า ระบบจะนับว่าข้ามไปวันถัดไป
+
+**เปิด CSV ใน Excel แล้วภาษาไทยเป็นตัวยึกยือไหม**
+ไม่ ไฟล์ส่งออกมี BOM ของ UTF-8 ภาษาไทยจึงแสดงถูกต้อง
+
+**พอร์ต 43123 มาจากไหน**
+ตั้งไว้ใน `package.json` ของโปรเจกต์นี้ แอปอื่นในชุดนี้ใช้พอร์ตเริ่มต้นของ Vite คือ 5173
+
 ---
 
-<div align="center">
+<p align="center">
   <sub>
     <a href="https://likaraynah.github.io/likaraynah/">Portfolio</a>
     &nbsp;·&nbsp;
@@ -70,4 +99,4 @@ npm run dev
     &nbsp;·&nbsp;
     <a href="https://github.com/likaraynah">@likaraynah</a>
   </sub>
-</div>
+</p>
